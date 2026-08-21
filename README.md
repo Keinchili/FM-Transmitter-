@@ -1,2 +1,16 @@
 # FM-Transmitter-
-A simple FM Transmitter wit Pi Pico W2 and old cables.
+A simple FM Transmitter wit Pi Pico and old cables.
+Playing FM transmitter on various Microcontrollers without using any external hardware
+
+ALERT !!!
+Do not use near public place , don't attach long wires(50cm - 75cm) in the GPIO 21 , it will act as an antenna and be more powerful and  transmit long distances,
+which could easily be illegal in your Germany(Europe) ! do it for experimental purposes
+
+Easy Instructions:
+1.Just press Boot pin on your Raspberry Pi Pico then plug it to your computer via usb cable you will see a new drive
+2.now either copy/paste or drag and drop one of the .uf2 files
+3. Then get a radio and set the Frequency to the number as in the file name
+4. Now you can play music on your laptop with the Pico attach and your hear the music on your radio
+If its your first time with the Pico get started here --> <a href="https://projecthub.arduino.cc/angadiameya007/getting-started-with-raspberry-pi-pico-in-arduino-ide-5e13ee">Getting Started with Raspberry Pi Pico in Arduino IDE</a> 
+
+good luck and fun!
