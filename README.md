@@ -4,7 +4,8 @@ Playing FM transmitter on various Microcontrollers without using any external ha
 
 ALERT !!!
 Do not use near public place , don't attach long wires(50cm - 75cm) in the GPIO 21 , it will act as an antenna and be more powerful and  transmit long distances,
-which could easily be illegal in your Germany(Europe) ! do it for experimental purposes
+which could easily be illegal in Germany(Europe)<br>
+DO IT FOR EXPERIMENTAL PURPOSES!!!!!<br>
 
 Easy Instructions:<br>
 1.Just press Boot pin on your Raspberry Pi Pico then plug it to your computer via usb cable you will see a new drive<br>
