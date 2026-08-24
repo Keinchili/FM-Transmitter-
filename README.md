@@ -16,35 +16,3 @@ If its your first time with the Pico get started here --> <a href="https://proje
 
 good luck and fun!
 
-
-
-
-if os.path.isfile(MANUAL_SELL_FLAG):
-    os.remove(MANUAL_SELL_FLAG)
-    if position_open:
-        log.info("🟡 Manueller Verkauf.")
-        order = place_order(
-            exchange, "sell", SYMBOL, base_free, last_price, reason="manual"
-        )
-        if order:
-            fill               = order.get("average") or last_price
-            pnl                = (fill - entry_price) / entry_price * 100
-            position_open      = False
-            entry_price        = None
-            peak_price         = None
-            cooldown_remaining = COOLDOWN_CANDLES  # ← NEU! Cooldown starten
-            log.info(f"Cooldown nach manuellem Verkauf: {COOLDOWN_CANDLES} Kerzen")
-            send_telegram(
-                f"🟡 Manuell verkauft: {SYMBOL} @ {fill:.2f} | "
-                f"PnL: {pnl:.2f}% | Cooldown: {COOLDOWN_CANDLES} Kerzen"
-            )
-            recent_trades.append({
-                "time":    pd.Timestamp.now(tz="UTC").isoformat(),
-                "side":    "sell",
-                "price":   fill,
-                "amount":  base_free,
-                "reason":  "manual",
-                "pnl_pct": round(pnl, 3),
-            })
-    else:
-        log.warning("Manueller Verkauf: keine Position offen.")
